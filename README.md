@@ -4,7 +4,7 @@
 
 ### Your Strategy. Your Universe.
 
-**A modern, customizable automation companion for Tower Defense Simulator.**
+**A modern, customizable automation companion for Tower Defense Simulator and Anime Adventures.**
 
 <a href="https://github.com/swxiity/Quasar-Releases/releases"><img alt="Download QUASAR" src="https://img.shields.io/badge/DOWNLOAD-QUASAR-CEB16B?style=for-the-badge&logo=github&logoColor=white&labelColor=171B19" /></a>
 <a href="https://discord.gg/MX7DtDFKwh"><img alt="Join our Discord" src="https://img.shields.io/badge/JOIN-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=171B19" /></a>
@@ -15,9 +15,10 @@
 [![Total downloads](https://img.shields.io/github/downloads/swxiity/Quasar-Releases/total?style=flat-square&color=459B7D)](https://github.com/swxiity/Quasar-Releases/releases)
 [![GitHub stars](https://img.shields.io/github/stars/swxiity/Quasar-Releases?style=flat-square&color=CEB16B)](https://github.com/swxiity/Quasar-Releases/stargazers)
 ![Platform](https://img.shields.io/badge/platform-Windows-557CA6?style=flat-square)
-![Status](https://img.shields.io/badge/status-BETA-459B7D?style=flat-square)
+![TDS](https://img.shields.io/badge/TDS-BETA-459B7D?style=flat-square)
+![AA](https://img.shields.io/badge/AA-ALPHA-CEB16B?style=flat-square)
 
-[Overview](#overview) · [Features](#features) · [Strategy Creator](#strategy-creator) · [Guided Record](#guided-record) · [Getting Started](#getting-started) · [Roadmap](#roadmap) · [Community](#community)
+[Overview](#overview) · [Supported Games](#supported-games) · [TDS](#tower-defense-simulator) · [AA](#anime-adventures) · [Getting Started](#getting-started) · [Roadmap](#roadmap) · [Community](#community)
 
 </div>
 
@@ -25,14 +26,23 @@
 
 ## Overview
 
-**QUASAR** is an external macro for Roblox Tower Defense Simulator (TDS), designed around accessibility, customization and a polished desktop experience.
+**QUASAR** is an external automation companion for Roblox, currently supporting **Tower Defense Simulator (TDS)** and **Anime Adventures (AA)**. Each game has its own dedicated workspace and strategy engine within a single Windows application.
 
 Create your own strategies, refine them in the visual editor and run them automatically — without being limited to predefined configurations or needing to write code.
 
 > [!NOTE]
-> **QUASAR TDS v1.0.0 BETA** marks the first official public release. QUASAR is an actively evolving project, and future updates will continue to improve reliability, compatibility and the user experience.
+> **QUASAR v1.5.1 BETA** introduces Anime Adventures **v0.6.0 ALPHA**, the first public AA release. Both games are available in a single installation. TDS remains in BETA, while AA is at an earlier stage of development.
 
-## Features
+## Supported Games
+
+| Game | Development status | Availability |
+| :--- | :--- | :--- |
+| **Tower Defense Simulator** | ![Public BETA](https://img.shields.io/badge/Public-BETA-459B7D?style=flat-square) | Existing supported TDS modes |
+| **Anime Adventures** | ![Public ALPHA](https://img.shields.io/badge/Public-ALPHA-CEB16B?style=flat-square) | Summer Event only |
+
+## Tower Defense Simulator
+
+### Features
 
 | System | Experience |
 | :--- | :--- |
@@ -74,7 +84,7 @@ Supported scenarios depend on the selected game mode, map and strategy. Gameplay
 
 </details>
 
-## Strategy Creator
+### Strategy Creator
 
 <div align="center">
 
@@ -96,7 +106,7 @@ Build your own strategies through a visual editor or Quasar Script. Start from s
 
 The core Strategy Creator is **free**. Optional Premium features are separate from strategy creation.
 
-## Guided Record
+### Guided Record
 
 Create a strategy by playing TDS with dedicated recording controls, then refine it without recording an entire match again.
 
@@ -123,12 +133,48 @@ Shortcuts can be customized in Settings.
 > [!IMPORTANT]
 > **Play & Record** remains an optional experimental Alpha feature. Guided Record is the recommended recording method for reliable strategy creation.
 
+## Anime Adventures
+
+<div align="center">
+
+**A new game. A dedicated engine. The same QUASAR experience.**
+
+</div>
+
+Anime Adventures v0.6.0 ALPHA introduces a dedicated automation workspace designed around AA's own unit placement, upgrades, matchmaking and farming workflows.
+
+### Features
+
+| System | Experience |
+| :--- | :--- |
+| **Summer Event** | Automated matchmaking and farming with a compatible strategy. |
+| **Grid-based Strategy Creator** | Configure unit placements and upgrades using the AA-specific placement grid. |
+| **Custom Pathing** | Configure movement routes for supported maps and strategies. |
+| **Automatic Replay** | Continue farming after supported match results. |
+| **Secret Portal Detection** | Color checks and fuzzy OCR for rare portal reward notifications. |
+| **Macro Activity** | Live console, wins, losses and session win rate. |
+| **Discord Webhooks** | Status updates, match results with screenshots when available, and dedicated Secret Portal alerts. |
+| **Integrated Roblox View** | A dedicated AA workspace with Normal and Shiny themes. |
+
+### Getting Started with AA
+
+1. Select **Anime Adventures** in QUASAR's game selector.
+2. Open the **Summer Event** workspace and connect Roblox.
+3. Create or import a compatible configuration, enable the placement grid, and save your strategy.
+4. Review the game setup and selected strategy before starting with `F1` (default shortcut).
+
+> [!IMPORTANT]
+> **Summer Event is the only officially supported AA mode in this Alpha.** A saved, grid-enabled strategy is required to start. Other modes are not yet officially supported. Expect occasional issues, and report them through Discord. Secret Portal detection still needs validation against an actual Secret drop.
+
 ## Getting Started
 
 1. Visit the [official releases page](https://github.com/swxiity/Quasar-Releases/releases/latest).
 2. Download the Windows application ZIP from **Assets** (not GitHub's automatic source-code archives).
 3. Extract the entire ZIP into a folder.
-4. Launch `Main.exe` and follow the first-launch setup before running a strategy.
+4. Launch `Main.exe`, select your game and follow the first-launch setup before running a strategy.
+
+> [!IMPORTANT]
+> When upgrading from v1.4.x, a clean installation is recommended. Back up your strategies, custom pathings and settings first. Only download QUASAR from this official GitHub repository.
 
 <details>
 <summary><b>Required TDS keybinds</b></summary>
@@ -158,25 +204,14 @@ Follow the remaining camera and game configuration instructions in your installe
 
 ## Roadmap
 
-### Supported Games
-
-| Game | Development status |
-| :--- | :--- |
-| **Tower Defense Simulator** | ![Public BETA](https://img.shields.io/badge/Public-BETA-459B7D?style=flat-square) |
-| **Anime Adventures** | ![Next](https://img.shields.io/badge/Next-Major_Project-CEB16B?style=flat-square) |
-
-### What's Next?
-
-**Anime Adventures** is the next major development priority for QUASAR, with a dedicated strategy and automation engine designed around its own gameplay.
-
-Tower Defense Simulator will continue receiving stability fixes, compatibility updates and quality-of-life improvements.
+Anime Adventures is now available in public Alpha, with Summer Event as its initial supported mode. Tower Defense Simulator will continue receiving stability fixes, compatibility updates and quality-of-life improvements.
 
 Planned additions include:
 
-- Anime Adventures support.
-- Game-specific engine isolation to minimize unnecessary background resource usage.
+- Further AA stability and Summer Event compatibility improvements.
+- Additional Anime Adventures modes after testing and validation.
 - Community Hub for discovering and sharing strategies.
-- Expanded game compatibility and additional quality-of-life improvements.
+- Continued improvements to the dedicated game engines, performance and user experience.
 
 *Roadmap items are planned features, not promises of availability or release dates.*
 
@@ -197,13 +232,13 @@ Join the official QUASAR Discord for announcements, development updates, feedbac
 
 <br />
 
-Please include your QUASAR version, the steps to reproduce the issue, your selected game mode, and relevant console output or screenshots. Remove private information, webhook URLs and credentials before sharing logs.
+Please include your QUASAR version, AA version if applicable, the selected game, the steps to reproduce the issue, your selected game mode, and relevant console output or screenshots. Remove private information, webhook URLs and credentials before sharing logs.
 
 </details>
 
 ## Disclaimer
 
-QUASAR is an independent, unofficial project and is not affiliated with Roblox or the developers of Tower Defense Simulator. Use the application only where permitted by applicable platform and game rules. This repository distributes releases; availability of the source code is not implied.
+QUASAR is an independent, unofficial project and is not affiliated with Roblox or the developers of Tower Defense Simulator or Anime Adventures. Use the application only where permitted by applicable platform and game rules. This repository distributes releases; availability of the source code is not implied.
 
 ---
 
