@@ -7,7 +7,7 @@
 **A modern, customizable automation companion for Tower Defense Simulator and Anime Adventures.**
 
 <a href="https://github.com/swxiity/Quasar-Releases/releases"><img alt="Download QUASAR" src="https://img.shields.io/badge/DOWNLOAD-QUASAR-CEB16B?style=for-the-badge&logo=github&logoColor=white&labelColor=171B19" /></a>
-<a href="https://discord.gg/MX7DtDFKwh"><img alt="Join our Discord" src="https://img.shields.io/badge/JOIN-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=171B19" /></a>
+<a href="https://discord.gg/rDFEapjzns"><img alt="Join our Discord" src="https://img.shields.io/badge/JOIN-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=171B19" /></a>
 
 <br />
 
@@ -221,9 +221,9 @@ Join the official QUASAR Discord for announcements, development updates, feedbac
 
 <div align="center">
 
-<a href="https://discord.gg/MX7DtDFKwh"><img alt="Join the QUASAR Discord community" src="https://img.shields.io/badge/JOIN_THE_QUASAR_COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+<a href="https://discord.gg/rDFEapjzns"><img alt="Join the QUASAR Discord community" src="https://img.shields.io/badge/JOIN_THE_QUASAR_COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 
-**[discord.gg/MX7DtDFKwh](https://discord.gg/MX7DtDFKwh)**
+**[discord.gg/rDFEapjzns](https://discord.gg/rDFEapjzns)**
 
 </div>
 
@@ -250,6 +250,6 @@ QUASAR is an independent, unofficial project and is not affiliated with Roblox o
 
 **Your Strategy. Your Universe.**
 
-[Releases](https://github.com/swxiity/Quasar-Releases/releases) · [Discord](https://discord.gg/MX7DtDFKwh) · [GitHub](https://github.com/swxiity/Quasar-Releases)
+[Releases](https://github.com/swxiity/Quasar-Releases/releases) · [Discord](https://discord.gg/rDFEapjzns) · [GitHub](https://github.com/swxiity/Quasar-Releases)
 
 </div>
